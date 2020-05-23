@@ -1,3 +1,3 @@
 # civicrm
 ## upgraden
-[instructies](upgradeinstructies civicrm)
+[instructies](upgradeinstructies-civicrm)
