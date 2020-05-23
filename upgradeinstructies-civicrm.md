@@ -28,3 +28,41 @@ je computer doorgeven:
 
 Nieuwe versies kunnen worden opgehaald op [de site van civicrm](https://civicrm.org/download)
 
+# draaiboek voor ssh
+
+Het originele draaiboek is te vinden in dit documentje van Martijn:
+https://docs.google.com/document/d/1QGOWpWAF5zQqYfeT7osO3ckei1twVQDI3QFOQGYX1z4/edit?usp=sharing
+
+De essentie van de upgrade is dat er een zipbestand met de nieuwe versie van civicrm wordt neegezet op de server. Daarnaast moeten ook de goede internationalization files voor Nederland worden neergezet.
+
+## aanpassingen server
+Aanpassingen worden gedaan door met ftp of met ssh in combinatie met ftp/scp de instructies uit te voeren. In directory public_html staat directory
+
+* civicrm-dev voor de dev-omgeving
+* civicrm-nw voor de test1-omgeving
+* civicrm voor de live-omgeving
+
+De upgrade moet in het juiste directory worden uitgevoerd.
+
+De onderstaande instructies zijn gebaseerd op gebruik van ssh en scp. Het juiste directory wordt in onderstaande instructies door systeemvariabele env weergegeven. Set ze in je shell als je de commando's rechtstreeks wil gebruiken.
+
+omg | env
+-|-
+O | export env=civicrm-dev
+T | export env=civicrm-nw
+P | export env=civicrm
+
+De site is hier te benaderen:
+http://civicrm-dev.rigpa.nl, http://civicrm.rigpa.nl of
+http://civicrm-nw.rigpa.nl 
+
+## stap 1: ingelogd zijn
+Belangrijk! Tijdens de procedure kan het gebeuren dat het lastig of onmogelijk wordt om opnieuw in te loggen in CiviCRM. Zorg daarom dat gedurende de procedure een scherm blijft openstaan waarmee de laatste stap kan worden gedaan, die via de browser verloopt.
+
+omg | url
+-|-
+O | https://civicrm-dev.rigpa.nl/wp-admin/admin.php?page=CiviCRM&q=civicrm/upgrade&reset=1
+P | https://civicrm.rigpa.nl/wp-admin/admin.php?page=CiviCRM&q=civicrm/upgrade&reset=1
+T | https://civicrm-nw.rigpa.nl/wp-admin/admin.php?page=CiviCRM&q=civicrm/upgrade&reset=1
+
+Laat dit scherm in de browser openstaan. 
