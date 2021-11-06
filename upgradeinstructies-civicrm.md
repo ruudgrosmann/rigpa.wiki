@@ -26,6 +26,7 @@ je computer doorgeven:
 | versie | datum |
 |-|-|
 | 4.6.37 | aug 2018 |
+| 5.43 | nov 2021 |
 
 Nieuwe versies kunnen worden opgehaald op [de site van civicrm](https://civicrm.org/download)
 
@@ -129,13 +130,12 @@ Instructie voor ssh:
 * stel variabele env in met
     * export env=civicrm-dev (voor dev) of
     * export env=civicrm (voor live) of
-* cd ~/public_html/$env/wp-content/plugins
+* cd ~/www/$env.rigpa.nl/public_html/wp-content/plugins
 * cp civicrm/civicrm.settings.php ~/tmp/settings.bu
 
 ## stap 6: oude versie veiligstellen
-geef public_html/$env/wp-content/plugins/civicrm een backup-naam
-
-* mv civicrm civicrm.vorig
+* geef ~/www/$env.rigpa.nl/public_html/wp-content/plugins/civicrm een backup-naam
+    * mv civicrm civicrm.vorig
 
 ## stap 7: installeren nieuwe versie
 In stap 3 zijn twee archiefbestanden neergezet in directory plugins. Die worden nu geinstalleerd.
@@ -148,7 +148,7 @@ In stap 3 zijn twee archiefbestanden neergezet in directory plugins. Die worden 
     * tar xvf ../civiloc.tar
 
 ## stap 8 legen cache.
-Verwijder nu alle bestanden en directories die staan in: ~/public_html/$env/wp-content/plugins/files/civicrm/templates_c, met uitzondering van .htaccess.
+Verwijder nu alle bestanden en directories die staan in: ~/www/$env.rigpa.nl/public_html/wp-content/plugins/files/civicrm/templates_c , met uitzondering van .htaccess.
 
 ## stap 9: uitvoeren upgrade
 Als het goed is staat er in de browser een scherm klaar met een button waarmee de daadwerkelijke upgrade wordt uitgevoerd. Zoniet, is te hopen dat je alsnog kan inloggen ;) Het script achter de link zal met name de database gaan aanpassen.
