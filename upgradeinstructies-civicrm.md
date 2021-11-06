@@ -19,7 +19,8 @@ je computer doorgeven:
 * linksboven knop 'go to cpanel'
 * onderdeel 'Advanced', 'ssh access'
 * vul public key in. SSH is nu mogelijk via port 18765 met
-  * ssh rigpa306@ams5.siteground.eu -p18765
+  * (was ssh rigpa306@ams5.siteground.eu -p18765)
+  * ssh -p18765 u221-wa9sagacmxh4@ams5.siteground.eu 
 
  # versies
 | versie | datum |
@@ -90,6 +91,7 @@ De localization files staan in een tar.gz-bestand. Het bevat veel meer dan nodig
       * tar cvf civiloc.tar civicrm
 * Zet vervolgens met scp het wordpress-bestand en de aangepast localization-zip met ftp op de goede server, in het plugins-directory
   * scp -P 18765 civiloc.tar civicrm-4.6.37-wordpress.zip rigpa306@ams5.siteground.eu:public_html/$env/wp-content/plugins
+  * scp -P 18765 civiloc.tar civicrm-4.6.37-wordpress.zip u221-wa9sagacmxh4@ams5.siteground.eu:www/$env.rigpa.nl/public_html/wp-content/plugins
 
 ## stap 4: database backuppen
 
