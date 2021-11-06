@@ -82,9 +82,9 @@ De localization files staan in een tar.gz-bestand. Het bevat veel meer dan nodig
 * Pak het tar.gz-bestand uit
   * de uitgepakte boom bevat de directory's l10n en sql. Ga de directory's in en verwijder alle bestanden in directory's die niet betrekking hebben op de locale van NL.
     * cd civicrm/sql
-    * mkdir ../tmp; mv *NL* ../tmp; rm -r *; mv ../tmp/* .; rmdir ../tmp
+    * mkdir ../tmp; mv \*NL\* ../tmp; rm -r \*; mv ../tmp/\* .; rmdir ../tmp
     * cd ../l10n
-    * mkdir ../tmp; mv *NL* ../tmp; rm -r *; mv ../tmp/* .; rmdir ../tmp
+    * mkdir ../tmp; mv \*NL\* ../tmp; rm -r \*; mv ../tmp/\* .; rmdir ../tmp
     * cd ../..
     * maak een zipbestand van de boom. Dat is dus vanaf het niveau civicrm.
       * tar cvf civiloc.tar civicrm
